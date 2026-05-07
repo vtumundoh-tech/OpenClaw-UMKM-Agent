@@ -12,9 +12,7 @@ actions:
   - call: get-orders-summary
     parameters:
       date: "{{ date }}"
-  - call: update-sheets-with-orders
-    parameters:
-      order_summary_data: "{{ order_summary_data }}"
+
 outputs:
   - text: >
       Estimasi Laporan Pesanan ({{ order_summary_data.date if order_summary_data.date else "Hari ini" }}):

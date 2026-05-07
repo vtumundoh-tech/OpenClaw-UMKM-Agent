@@ -55,7 +55,7 @@
           "maxTokens": 65536
         }
       ],
-      "apiKey": "${OPENROUTER_KEY_MODEL}"
+      "apiKey": "OPENROUTER_KEY_AUTH"
     },
     "arcee": {
       "baseUrl": "https://openrouter.ai/v1",
@@ -116,7 +116,7 @@
           }
         }
       ],
-      "apiKey": "${OPENROUTER_KEY_MODEL}"
+      "apiKey": "OPENROUTER_KEY_AUTH"
     },
     "codex": {
       "baseUrl": "https://chatgpt.com/backend-api/v1",
